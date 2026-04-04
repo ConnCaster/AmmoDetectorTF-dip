@@ -1,0 +1,8 @@
+.idea/
+cmake-build-debug_msvc/
+data/
+data_for_tests/
+work_history/
+deps/tensorflow_bkp
+.gitmodules
+deps/
